@@ -1,3 +1,9 @@
+## [0.117.2](https://github.com/koharu-rs/koharu/compare/0.117.1..0.117.2) - 2026-12-09
+
+### ⚡ Performance
+
+- *(desktop)* Redraw the canvas only for a change that names a page it shows, not every change in a run ([#1957](https://github.com/koharu-rs/koharu/issues/1957)) - ([bce26d1](https://github.com/koharu-rs/koharu/commit/bce26d1d1cc61a614850caac57be8d78e9dff03c))
+
 ## [0.117.1](https://github.com/koharu-rs/koharu/compare/0.117.0..0.117.1) - 2026-12-08
 
 ### 🐛 Bug Fixes
